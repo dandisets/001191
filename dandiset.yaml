@@ -3,7 +3,16 @@
 # and obtained from the dandiarchive.
 '@context': 
   https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.8/context.json
-about: []
+about:
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_385
+  name: Primary visual area
+  schemaKey: Anatomy
+- identifier: https://purl.brain-bican.org/ontology/mbao/MBA_669
+  name: Visual areas
+  schemaKey: Anatomy
+- identifier: https://www.cognitiveatlas.org/concept/id/trm_4a3fd79d0b4b5
+  name: visual perception
+  schemaKey: GenericType
 access:
 - embargoedUntil: '2026-06-15'
   schemaKey: AccessRequirements
@@ -29,8 +38,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: signal filtering technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 295485128117
-  numberOfFiles: 18
+  numberOfBytes: 312698817549
+  numberOfFiles: 19
   numberOfSubjects: 17
   schemaKey: AssetsSummary
   species:
@@ -51,12 +60,14 @@ citation: Barnea, Noa; Bawany, Ahad; Belski, Hannah; Bussi, Ivana; Carlson, Mika
   Archive. https://dandiarchive.org/dandiset/001191/draft
 contributor:
 - awardNumber: 1 U24 NS 113646-01A1
+  identifier: https://ror.org/01cwqze88
   name: National Institutes of Health (NIH)
   roleName:
   - dcite:Funder
   schemaKey: Organization
 - affiliation:
-  - name: Weizmann Institute of Science
+  - identifier: https://ror.org/0316ej306
+    name: Weizmann Institute of Science
     schemaKey: Affiliation
   email: noa.barnea5@gmail.com
   identifier: 0009-0009-2913-6757
@@ -68,6 +79,7 @@ contributor:
 - affiliation:
   - name: Allen Institute
     schemaKey: Affiliation
+  identifier: 0009-0002-5495-5411
   includeInCitation: true
   name: Bawany, Ahad
   roleName:
@@ -100,7 +112,8 @@ contributor:
   - dcite:Researcher
   schemaKey: Person
 - affiliation:
-  - name: Weizmann Institute of Science
+  - identifier: https://ror.org/0316ej306
+    name: Weizmann Institute of Science
     schemaKey: Affiliation
   email: daniel.deitch@weizmann.ac.il
   includeInCitation: true
@@ -110,7 +123,8 @@ contributor:
   - dcite:FormalAnalysis
   schemaKey: Person
 - affiliation:
-  - name: Allen Institute
+  - identifier: https://ror.org/03cpe7c52
+    name: Allen Institute
     schemaKey: Affiliation
   identifier: 0000-0001-7788-0200
   includeInCitation: true
@@ -154,7 +168,8 @@ contributor:
   - dcite:Researcher
   schemaKey: Person
 - affiliation:
-  - name: Allen Institute
+  - identifier: https://ror.org/03cpe7c52
+    name: Allen Institute
     schemaKey: Affiliation
   email: jeromel@alleninstitute.org
   identifier: 0000-0002-0131-0938
@@ -192,7 +207,8 @@ contributor:
   - dcite:Software
   schemaKey: Person
 - affiliation:
-  - name: Weizmann Institute of Science
+  - identifier: https://ror.org/0316ej306
+    name: Weizmann Institute of Science
     schemaKey: Affiliation
   email: alon.rubin@gmail.com
   includeInCitation: true
@@ -246,7 +262,8 @@ contributor:
   - dcite:Researcher
   schemaKey: Person
 - affiliation:
-  - name: Weizmann Institute of Science
+  - identifier: https://ror.org/0316ej306
+    name: Weizmann Institute of Science
     schemaKey: Affiliation
   email: yaniv.ziv@weizmann.ac.il
   identifier: 0000-0001-6658-9303
@@ -294,6 +311,11 @@ keywords:
 - Ecephys
 - Neuropixels
 - Mice
+- hysteresis
+- repetition suppression
+- sensory adaptation
+- stimulus history effects
+- natural stimuli
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
