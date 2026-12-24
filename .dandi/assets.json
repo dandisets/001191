@@ -3529,11 +3529,11 @@
 },
 {
 "asset_id":
-"926a1788-bc00-4db1-af57-94612f7ce6bf",
+"785e16a1-f0d0-40ee-912a-3095b7c334eb",
 "blob":
-"ee224ad2-a430-41c3-925e-d1278814970c",
+"a217c260-1045-485e-9119-3d0b1f0a46b1",
 "created":
-"2026-10-21T20:18:27.982749Z",
+"2026-12-24T03:32:40.577698Z",
 "metadata":
 {
 "@context":
@@ -3557,29 +3557,29 @@
 }
 ],
 "blobDateModified":
-"2026-10-21T20:16:10.972626Z",
+"2026-12-24T03:30:50.336984Z",
 "contentSize":
 16613222968,
 "contentUrl":
 [
-"https://api.dandiarchive.org/api/assets/926a1788-bc00-4db1-af57-94612f7ce6bf/download/",
-"https://dandiarchive.s3.amazonaws.com/blobs/ee2/24a/ee224ad2-a430-41c3-925e-d1278814970c"
+"https://api.dandiarchive.org/api/assets/785e16a1-f0d0-40ee-912a-3095b7c334eb/download/",
+"https://dandiarchive.s3.amazonaws.com/blobs/a21/7c2/a217c260-1045-485e-9119-3d0b1f0a46b1"
 ],
 "dateModified":
-"2026-10-21T20:17:04.847682Z",
+"2026-12-24T03:31:34.331962Z",
 "digest":
 {
 "dandi:dandi-etag":
-"cd77f71de8c14b74cae8d4ca27ae9bec-248",
+"530f24ada2e924a6aca352f56cd12e19-248",
 "dandi:sha2-256":
-"8c2709f248821a50663399f8936693e83cb14fc716803b145518ee03a30a975d"
+"138e02a51ef8d2b58adc612a293cddb8413d6ad3020bf2775347a602112849cf"
 },
 "encodingFormat":
 "application/x-nwb",
 "id":
-"dandiasset:926a1788-bc00-4db1-af57-94612f7ce6bf",
+"dandiasset:785e16a1-f0d0-40ee-912a-3095b7c334eb",
 "identifier":
-"926a1788-bc00-4db1-af57-94612f7ce6bf",
+"785e16a1-f0d0-40ee-912a-3095b7c334eb",
 "measurementTechnique":
 [
 {
@@ -3596,7 +3596,7 @@
 },
 {
 "name":
-"surgical technique",
+"signal filtering technique",
 "schemaKey":
 "MeasurementTechniqueType"
 },
@@ -3608,7 +3608,7 @@
 },
 {
 "name":
-"signal filtering technique",
+"surgical technique",
 "schemaKey":
 "MeasurementTechniqueType"
 }
@@ -3625,7 +3625,7 @@
 "schemaKey":
 "PropertyValue",
 "value":
-"ElectricalSeries"
+"Units"
 },
 {
 "schemaKey":
@@ -3643,13 +3643,13 @@
 "schemaKey":
 "PropertyValue",
 "value":
-"Units"
+"LFP"
 },
 {
 "schemaKey":
 "PropertyValue",
 "value":
-"LFP"
+"ElectricalSeries"
 }
 ],
 "wasAttributedTo":
@@ -3697,6 +3697,569 @@
 }
 }
 ],
+"wasDerivedFrom":
+[
+{
+"anatomy":
+[
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1113",
+"name":
+"Interanterodorsal nucleus of the thalamus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_64",
+"name":
+"Anterodorsal nucleus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_997",
+"name":
+"root",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_603",
+"name":
+"fimbria",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_466",
+"name":
+"alveus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_81",
+"name":
+"lateral ventricle",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_484682516",
+"name":
+"corpus callosum, body",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_940",
+"name":
+"cingulum bundle",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_927",
+"name":
+"Anterior cingulate area, dorsal part, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_919",
+"name":
+"Anterior cingulate area, dorsal part, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1021",
+"name":
+"Secondary motor area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_767",
+"name":
+"Secondary motor area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_648",
+"name":
+"Primary motor area, Layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_943",
+"name":
+"Primary motor area, Layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_320",
+"name":
+"Primary motor area, Layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_484682520",
+"name":
+"optic radiation",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1009",
+"name":
+"fiber tracts",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_178",
+"name":
+"Ventral part of the lateral geniculate complex",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_463",
+"name":
+"Field CA3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_423",
+"name":
+"Field CA2",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_382",
+"name":
+"Field CA1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_986",
+"name":
+"corpus callosum, splenium",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782570",
+"name":
+"Anterior area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782566",
+"name":
+"Anterior area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782562",
+"name":
+"Anterior area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782558",
+"name":
+"Anterior area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782554",
+"name":
+"Anterior area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1066",
+"name":
+"Anteromedial visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_281",
+"name":
+"Anteromedial visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_27",
+"name":
+"Intergeniculate leaflet of the lateral geniculate complex",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_496345668",
+"name":
+"Dorsal part of the lateral geniculate complex, core",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_496345664",
+"name":
+"Dorsal part of the lateral geniculate complex, shell",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_916",
+"name":
+"brachium of the superior colliculus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_632",
+"name":
+"Dentate gyrus, granule cell layer",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_10703",
+"name":
+"Dentate gyrus, molecular layer",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_971",
+"name":
+"corpus callosum, posterior forceps",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_305",
+"name":
+"Primary visual area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_33",
+"name":
+"Primary visual area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_778",
+"name":
+"Primary visual area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_721",
+"name":
+"Primary visual area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_821",
+"name":
+"Primary visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_593",
+"name":
+"Primary visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_121",
+"name":
+"Lateral visual area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_74",
+"name":
+"Lateral visual area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_613",
+"name":
+"Lateral visual area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_573",
+"name":
+"Lateral visual area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_973",
+"name":
+"Lateral visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_421",
+"name":
+"Lateral visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1088",
+"name":
+"Medial geniculate complex, medial part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1079",
+"name":
+"Medial geniculate complex, ventral part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1072",
+"name":
+"Medial geniculate complex, dorsal part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_549",
+"name":
+"Thalamus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_10704",
+"name":
+"Dentate gyrus, polymorph layer",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_649",
+"name":
+"Anterolateral visual area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_601",
+"name":
+"Anterolateral visual area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_233",
+"name":
+"Anterolateral visual area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1114",
+"name":
+"Anterolateral visual area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_905",
+"name":
+"Anterolateral visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1074",
+"name":
+"Anterolateral visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_477",
+"name":
+"Striatum",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_698",
+"name":
+"Olfactory areas",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_597",
+"name":
+"Taenia tecta, dorsal part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_814",
+"name":
+"Dorsal peduncular area",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_827",
+"name":
+"Infralimbic area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_363",
+"name":
+"Prelimbic area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_84",
+"name":
+"Prelimbic area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_962",
+"name":
+"Secondary motor area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_656",
+"name":
+"Secondary motor area, layer 1",
+"schemaKey":
+"Anatomy"
+}
+],
+"identifier":
+"brain-region-sample",
+"sampleType":
+{
+"name":
+"tissuesample",
+"schemaKey":
+"SampleType"
+},
+"schemaKey":
+"BioSample"
+}
+],
 "wasGeneratedBy":
 [
 {
@@ -3717,15 +4280,15 @@
 "description":
 "Metadata generated by DANDI cli",
 "endDate":
-"2026-10-21T20:17:04.847634Z",
+"2026-12-24T03:31:34.331937Z",
 "id":
-"urn:uuid:9f17e0fb-05ec-4196-9fe8-188de49d8429",
+"urn:uuid:c1b36634-fc15-4408-ad42-786c6a6254c4",
 "name":
 "Metadata generation",
 "schemaKey":
 "Activity",
 "startDate":
-"2026-10-21T20:17:02.777999Z",
+"2026-12-24T03:31:33.112198Z",
 "wasAssociatedWith":
 [
 {
@@ -3738,14 +4301,14 @@
 "url":
 "https://github.com/dandi/dandi-cli",
 "version":
-"0.74.3"
+"0.85.0"
 }
 ]
 }
 ]
 },
 "modified":
-"2026-10-21T20:18:27.982769Z",
+"2026-12-24T03:32:40.577718Z",
 "path":
 "sub-865073/sub-865073_ses-ecephys-865073-2026-08-10-09-36-13_ecephys.nwb",
 "size":
@@ -3753,11 +4316,11 @@
 },
 {
 "asset_id":
-"b6feb936-3e95-4c3d-8666-7b64d39b958c",
+"32859df6-3128-4e99-bab7-9ab71414732e",
 "blob":
-"abd02d75-f9e1-4bf1-a765-bb9755a78ecd",
+"70aa2489-5abc-4cfc-a5cc-6f584bcf689a",
 "created":
-"2026-10-22T00:46:35.041442Z",
+"2026-12-24T03:16:15.476521Z",
 "metadata":
 {
 "@context":
@@ -3781,40 +4344,34 @@
 }
 ],
 "blobDateModified":
-"2026-10-22T00:44:17.841538Z",
+"2026-12-24T03:14:14.229691Z",
 "contentSize":
 17249965160,
 "contentUrl":
 [
-"https://api.dandiarchive.org/api/assets/b6feb936-3e95-4c3d-8666-7b64d39b958c/download/",
-"https://dandiarchive.s3.amazonaws.com/blobs/abd/02d/abd02d75-f9e1-4bf1-a765-bb9755a78ecd"
+"https://api.dandiarchive.org/api/assets/32859df6-3128-4e99-bab7-9ab71414732e/download/",
+"https://dandiarchive.s3.amazonaws.com/blobs/70a/a24/70aa2489-5abc-4cfc-a5cc-6f584bcf689a"
 ],
 "dateModified":
-"2026-10-22T00:45:07.128151Z",
+"2026-12-24T03:15:04.597462Z",
 "digest":
 {
 "dandi:dandi-etag":
-"2ffcda0635b7d9e8059512e3d554d7f3-258",
+"599959cb774e301e3a40dbc893bf8fdb-258",
 "dandi:sha2-256":
-"766ac6b449226a08abeb7d5e48074a674414f7164bdaa97a12f4037f33ff48d3"
+"b615d755ab2a9432c758633ea6cd7cc66d01236bf27ab917a1da7ce0549aeb92"
 },
 "encodingFormat":
 "application/x-nwb",
 "id":
-"dandiasset:b6feb936-3e95-4c3d-8666-7b64d39b958c",
+"dandiasset:32859df6-3128-4e99-bab7-9ab71414732e",
 "identifier":
-"b6feb936-3e95-4c3d-8666-7b64d39b958c",
+"32859df6-3128-4e99-bab7-9ab71414732e",
 "measurementTechnique":
 [
 {
 "name":
-"surgical technique",
-"schemaKey":
-"MeasurementTechniqueType"
-},
-{
-"name":
-"spike sorting technique",
+"analytical technique",
 "schemaKey":
 "MeasurementTechniqueType"
 },
@@ -3826,13 +4383,19 @@
 },
 {
 "name":
+"spike sorting technique",
+"schemaKey":
+"MeasurementTechniqueType"
+},
+{
+"name":
 "multi electrode extracellular electrophysiology recording technique",
 "schemaKey":
 "MeasurementTechniqueType"
 },
 {
 "name":
-"analytical technique",
+"surgical technique",
 "schemaKey":
 "MeasurementTechniqueType"
 }
@@ -3849,7 +4412,7 @@
 "schemaKey":
 "PropertyValue",
 "value":
-"ElectrodeGroup"
+"Units"
 },
 {
 "schemaKey":
@@ -3861,19 +4424,19 @@
 "schemaKey":
 "PropertyValue",
 "value":
-"ElectricalSeries"
-},
-{
-"schemaKey":
-"PropertyValue",
-"value":
 "ProcessingModule"
 },
 {
 "schemaKey":
 "PropertyValue",
 "value":
-"Units"
+"ElectricalSeries"
+},
+{
+"schemaKey":
+"PropertyValue",
+"value":
+"ElectrodeGroup"
 }
 ],
 "wasAttributedTo":
@@ -3921,6 +4484,561 @@
 }
 }
 ],
+"wasDerivedFrom":
+[
+{
+"anatomy":
+[
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_64",
+"name":
+"Anterodorsal nucleus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_997",
+"name":
+"root",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_10703",
+"name":
+"Dentate gyrus, molecular layer",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_603",
+"name":
+"fimbria",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_466",
+"name":
+"alveus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_463",
+"name":
+"Field CA3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_484682516",
+"name":
+"corpus callosum, body",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_940",
+"name":
+"cingulum bundle",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1085",
+"name":
+"Secondary motor area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1021",
+"name":
+"Secondary motor area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_844",
+"name":
+"Primary motor area, Layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_648",
+"name":
+"Primary motor area, Layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_943",
+"name":
+"Primary motor area, Layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_320",
+"name":
+"Primary motor area, Layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_484682520",
+"name":
+"optic radiation",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1009",
+"name":
+"fiber tracts",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_549",
+"name":
+"Thalamus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_178",
+"name":
+"Ventral part of the lateral geniculate complex",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_496345668",
+"name":
+"Dorsal part of the lateral geniculate complex, core",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_423",
+"name":
+"Field CA2",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_382",
+"name":
+"Field CA1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_986",
+"name":
+"corpus callosum, splenium",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782570",
+"name":
+"Anterior area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782566",
+"name":
+"Anterior area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782562",
+"name":
+"Anterior area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782558",
+"name":
+"Anterior area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782554",
+"name":
+"Anterior area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782550",
+"name":
+"Anterior area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_484682524",
+"name":
+"auditory radiation",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_27",
+"name":
+"Intergeniculate leaflet of the lateral geniculate complex",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_496345664",
+"name":
+"Dorsal part of the lateral geniculate complex, shell",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_916",
+"name":
+"brachium of the superior colliculus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_632",
+"name":
+"Dentate gyrus, granule cell layer",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_971",
+"name":
+"corpus callosum, posterior forceps",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_305",
+"name":
+"Primary visual area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_33",
+"name":
+"Primary visual area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_778",
+"name":
+"Primary visual area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_721",
+"name":
+"Primary visual area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_821",
+"name":
+"Primary visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_593",
+"name":
+"Primary visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_797",
+"name":
+"Zona incerta",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_313",
+"name":
+"Midbrain",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_10704",
+"name":
+"Dentate gyrus, polymorph layer",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_121",
+"name":
+"Lateral visual area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_74",
+"name":
+"Lateral visual area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_613",
+"name":
+"Lateral visual area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_573",
+"name":
+"Lateral visual area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_973",
+"name":
+"Lateral visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_421",
+"name":
+"Lateral visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1088",
+"name":
+"Medial geniculate complex, medial part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1079",
+"name":
+"Medial geniculate complex, ventral part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1072",
+"name":
+"Medial geniculate complex, dorsal part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_649",
+"name":
+"Anterolateral visual area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_601",
+"name":
+"Anterolateral visual area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_233",
+"name":
+"Anterolateral visual area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1114",
+"name":
+"Anterolateral visual area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_905",
+"name":
+"Anterolateral visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1074",
+"name":
+"Anterolateral visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_698",
+"name":
+"Olfactory areas",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_597",
+"name":
+"Taenia tecta, dorsal part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_814",
+"name":
+"Dorsal peduncular area",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1054",
+"name":
+"Infralimbic area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_84",
+"name":
+"Prelimbic area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_919",
+"name":
+"Anterior cingulate area, dorsal part, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_767",
+"name":
+"Secondary motor area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_962",
+"name":
+"Secondary motor area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_656",
+"name":
+"Secondary motor area, layer 1",
+"schemaKey":
+"Anatomy"
+}
+],
+"identifier":
+"brain-region-sample",
+"sampleType":
+{
+"name":
+"tissuesample",
+"schemaKey":
+"SampleType"
+},
+"schemaKey":
+"BioSample"
+}
+],
 "wasGeneratedBy":
 [
 {
@@ -3941,15 +5059,15 @@
 "description":
 "Metadata generated by DANDI cli",
 "endDate":
-"2026-10-22T00:45:07.128123Z",
+"2026-12-24T03:15:04.597419Z",
 "id":
-"urn:uuid:f106aa63-f06b-4225-9edc-88b6c788b1f4",
+"urn:uuid:d95e8f23-f2ba-4792-92e3-1a9ea3de8c9a",
 "name":
 "Metadata generation",
 "schemaKey":
 "Activity",
 "startDate":
-"2026-10-22T00:45:05.457017Z",
+"2026-12-24T03:15:02.775702Z",
 "wasAssociatedWith":
 [
 {
@@ -3962,14 +5080,14 @@
 "url":
 "https://github.com/dandi/dandi-cli",
 "version":
-"0.74.3"
+"0.85.0"
 }
 ]
 }
 ]
 },
 "modified":
-"2026-10-22T00:46:35.041455Z",
+"2026-12-24T03:16:15.476544Z",
 "path":
 "sub-865073/sub-865073_ses-ecephys-865073-2026-08-11-10-14-44_ecephys.nwb",
 "size":
@@ -3977,11 +5095,11 @@
 },
 {
 "asset_id":
-"73263bee-f004-4628-9c5b-80443ae72bd9",
+"70700e5a-7c5b-4e38-af8a-4fe0f9672bb9",
 "blob":
-"ffe21285-9118-4a9b-ab85-071f21071e79",
+"87543571-9341-4ddb-9cb5-9b07144e36e3",
 "created":
-"2026-10-22T01:00:19.314936Z",
+"2026-12-24T03:23:47.330729Z",
 "metadata":
 {
 "@context":
@@ -4005,31 +5123,37 @@
 }
 ],
 "blobDateModified":
-"2026-10-22T00:58:19.875627Z",
+"2026-12-24T03:21:40.351266Z",
 "contentSize":
-16621369894,
+16621337126,
 "contentUrl":
 [
-"https://api.dandiarchive.org/api/assets/73263bee-f004-4628-9c5b-80443ae72bd9/download/",
-"https://dandiarchive.s3.amazonaws.com/blobs/ffe/212/ffe21285-9118-4a9b-ab85-071f21071e79"
+"https://api.dandiarchive.org/api/assets/70700e5a-7c5b-4e38-af8a-4fe0f9672bb9/download/",
+"https://dandiarchive.s3.amazonaws.com/blobs/875/435/87543571-9341-4ddb-9cb5-9b07144e36e3"
 ],
 "dateModified":
-"2026-10-22T00:59:07.563431Z",
+"2026-12-24T03:22:20.889042Z",
 "digest":
 {
 "dandi:dandi-etag":
-"29611c2035d93abfe27ee186f7319085-248",
+"0844dbfbccbbb627e362054f7bf81f8f-248",
 "dandi:sha2-256":
-"b39046f7ee1baec408aff160cc993fb61813dd857f89ae95fb123093de692f75"
+"789d53e98462222af8d01389fe19956e96c547da83b5cc7353cedb8ff5afd1c5"
 },
 "encodingFormat":
 "application/x-nwb",
 "id":
-"dandiasset:73263bee-f004-4628-9c5b-80443ae72bd9",
+"dandiasset:70700e5a-7c5b-4e38-af8a-4fe0f9672bb9",
 "identifier":
-"73263bee-f004-4628-9c5b-80443ae72bd9",
+"70700e5a-7c5b-4e38-af8a-4fe0f9672bb9",
 "measurementTechnique":
 [
+{
+"name":
+"signal filtering technique",
+"schemaKey":
+"MeasurementTechniqueType"
+},
 {
 "name":
 "spike sorting technique",
@@ -4038,7 +5162,7 @@
 },
 {
 "name":
-"signal filtering technique",
+"analytical technique",
 "schemaKey":
 "MeasurementTechniqueType"
 },
@@ -4051,12 +5175,6 @@
 {
 "name":
 "surgical technique",
-"schemaKey":
-"MeasurementTechniqueType"
-},
-{
-"name":
-"analytical technique",
 "schemaKey":
 "MeasurementTechniqueType"
 }
@@ -4079,25 +5197,25 @@
 "schemaKey":
 "PropertyValue",
 "value":
-"ElectricalSeries"
-},
-{
-"schemaKey":
-"PropertyValue",
-"value":
 "ProcessingModule"
 },
 {
 "schemaKey":
 "PropertyValue",
 "value":
-"Units"
+"LFP"
 },
 {
 "schemaKey":
 "PropertyValue",
 "value":
-"LFP"
+"ElectricalSeries"
+},
+{
+"schemaKey":
+"PropertyValue",
+"value":
+"Units"
 }
 ],
 "wasAttributedTo":
@@ -4145,6 +5263,529 @@
 }
 }
 ],
+"wasDerivedFrom":
+[
+{
+"anatomy":
+[
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_155",
+"name":
+"Lateral dorsal nucleus of thalamus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_997",
+"name":
+"root",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_466",
+"name":
+"alveus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_463",
+"name":
+"Field CA3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_484682516",
+"name":
+"corpus callosum, body",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_940",
+"name":
+"cingulum bundle",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_882",
+"name":
+"Primary motor area, Layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_844",
+"name":
+"Primary motor area, Layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_648",
+"name":
+"Primary motor area, Layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_943",
+"name":
+"Primary motor area, Layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_320",
+"name":
+"Primary motor area, Layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_178",
+"name":
+"Ventral part of the lateral geniculate complex",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_27",
+"name":
+"Intergeniculate leaflet of the lateral geniculate complex",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_496345668",
+"name":
+"Dorsal part of the lateral geniculate complex, core",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_496345664",
+"name":
+"Dorsal part of the lateral geniculate complex, shell",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_10703",
+"name":
+"Dentate gyrus, molecular layer",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_382",
+"name":
+"Field CA1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_986",
+"name":
+"corpus callosum, splenium",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_484682520",
+"name":
+"optic radiation",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782570",
+"name":
+"Anterior area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782566",
+"name":
+"Anterior area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782562",
+"name":
+"Anterior area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782558",
+"name":
+"Anterior area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782554",
+"name":
+"Anterior area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1066",
+"name":
+"Anteromedial visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_281",
+"name":
+"Anteromedial visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1009",
+"name":
+"fiber tracts",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_916",
+"name":
+"brachium of the superior colliculus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_10704",
+"name":
+"Dentate gyrus, polymorph layer",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_632",
+"name":
+"Dentate gyrus, granule cell layer",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_971",
+"name":
+"corpus callosum, posterior forceps",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_305",
+"name":
+"Primary visual area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_33",
+"name":
+"Primary visual area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_778",
+"name":
+"Primary visual area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_721",
+"name":
+"Primary visual area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_821",
+"name":
+"Primary visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_593",
+"name":
+"Primary visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1079",
+"name":
+"Medial geniculate complex, ventral part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1072",
+"name":
+"Medial geniculate complex, dorsal part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_121",
+"name":
+"Lateral visual area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_74",
+"name":
+"Lateral visual area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_613",
+"name":
+"Lateral visual area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_573",
+"name":
+"Lateral visual area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_973",
+"name":
+"Lateral visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_421",
+"name":
+"Lateral visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_649",
+"name":
+"Anterolateral visual area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_601",
+"name":
+"Anterolateral visual area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_233",
+"name":
+"Anterolateral visual area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1114",
+"name":
+"Anterolateral visual area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_905",
+"name":
+"Anterolateral visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1074",
+"name":
+"Anterolateral visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_258",
+"name":
+"Lateral septal nucleus, rostral (rostroventral) part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_477",
+"name":
+"Striatum",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_98",
+"name":
+"subependymal zone",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_81",
+"name":
+"lateral ventricle",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_956",
+"name":
+"corpus callosum, anterior forceps",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_132",
+"name":
+"Prelimbic area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_927",
+"name":
+"Anterior cingulate area, dorsal part, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_919",
+"name":
+"Anterior cingulate area, dorsal part, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1021",
+"name":
+"Secondary motor area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_767",
+"name":
+"Secondary motor area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_962",
+"name":
+"Secondary motor area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_656",
+"name":
+"Secondary motor area, layer 1",
+"schemaKey":
+"Anatomy"
+}
+],
+"identifier":
+"brain-region-sample",
+"sampleType":
+{
+"name":
+"tissuesample",
+"schemaKey":
+"SampleType"
+},
+"schemaKey":
+"BioSample"
+}
+],
 "wasGeneratedBy":
 [
 {
@@ -4165,15 +5806,15 @@
 "description":
 "Metadata generated by DANDI cli",
 "endDate":
-"2026-10-22T00:59:07.563404Z",
+"2026-12-24T03:22:20.889008Z",
 "id":
-"urn:uuid:8c25dbf7-986c-4cef-9c2e-053042b4d5c8",
+"urn:uuid:bce2192a-7202-470d-94b8-4c144e7b2bdf",
 "name":
 "Metadata generation",
 "schemaKey":
 "Activity",
 "startDate":
-"2026-10-22T00:59:05.934881Z",
+"2026-12-24T03:22:19.556089Z",
 "wasAssociatedWith":
 [
 {
@@ -4186,26 +5827,26 @@
 "url":
 "https://github.com/dandi/dandi-cli",
 "version":
-"0.74.3"
+"0.85.0"
 }
 ]
 }
 ]
 },
 "modified":
-"2026-10-22T01:00:19.314950Z",
+"2026-12-24T03:23:47.330743Z",
 "path":
 "sub-865934/sub-865934_ses-ecephys-865934-2026-08-10-17-40-07_ecephys.nwb",
 "size":
-16621369894
+16621337126
 },
 {
 "asset_id":
-"00ac5a39-b3ba-4562-9541-2680706f26cb",
+"1380854f-09cf-4a28-bad4-530b1ee6274c",
 "blob":
-"d12b1787-c9d3-4a77-9e19-5b613587bd80",
+"ea151736-327e-4a28-817d-235da60a10f6",
 "created":
-"2026-10-22T01:06:52.798713Z",
+"2026-12-24T03:34:22.633617Z",
 "metadata":
 {
 "@context":
@@ -4229,31 +5870,37 @@
 }
 ],
 "blobDateModified":
-"2026-10-22T01:04:14.393607Z",
+"2026-12-24T03:32:28.623562Z",
 "contentSize":
 17213689432,
 "contentUrl":
 [
-"https://api.dandiarchive.org/api/assets/00ac5a39-b3ba-4562-9541-2680706f26cb/download/",
-"https://dandiarchive.s3.amazonaws.com/blobs/d12/b17/d12b1787-c9d3-4a77-9e19-5b613587bd80"
+"https://api.dandiarchive.org/api/assets/1380854f-09cf-4a28-bad4-530b1ee6274c/download/",
+"https://dandiarchive.s3.amazonaws.com/blobs/ea1/517/ea151736-327e-4a28-817d-235da60a10f6"
 ],
 "dateModified":
-"2026-10-22T01:05:03.843425Z",
+"2026-12-24T03:33:10.784430Z",
 "digest":
 {
 "dandi:dandi-etag":
-"17eb95152a3654b5d4a07eecaf58e05c-257",
+"a71f760d62a883d0c5ec3cd46d7dede8-257",
 "dandi:sha2-256":
-"98ae61289d6e7d94638e7451b543b7b9a2963243322925aa26e0c8a321f5557c"
+"887b9f410984e2c0ff7fa57e5a6ac5ad4e4b2ae566e30736e18aa4d3ff2d3314"
 },
 "encodingFormat":
 "application/x-nwb",
 "id":
-"dandiasset:00ac5a39-b3ba-4562-9541-2680706f26cb",
+"dandiasset:1380854f-09cf-4a28-bad4-530b1ee6274c",
 "identifier":
-"00ac5a39-b3ba-4562-9541-2680706f26cb",
+"1380854f-09cf-4a28-bad4-530b1ee6274c",
 "measurementTechnique":
 [
+{
+"name":
+"analytical technique",
+"schemaKey":
+"MeasurementTechniqueType"
+},
 {
 "name":
 "spike sorting technique",
@@ -4262,13 +5909,7 @@
 },
 {
 "name":
-"signal filtering technique",
-"schemaKey":
-"MeasurementTechniqueType"
-},
-{
-"name":
-"analytical technique",
+"multi electrode extracellular electrophysiology recording technique",
 "schemaKey":
 "MeasurementTechniqueType"
 },
@@ -4280,7 +5921,7 @@
 },
 {
 "name":
-"multi electrode extracellular electrophysiology recording technique",
+"signal filtering technique",
 "schemaKey":
 "MeasurementTechniqueType"
 }
@@ -4293,6 +5934,18 @@
 "0.7.0",
 "variableMeasured":
 [
+{
+"schemaKey":
+"PropertyValue",
+"value":
+"LFP"
+},
+{
+"schemaKey":
+"PropertyValue",
+"value":
+"Units"
+},
 {
 "schemaKey":
 "PropertyValue",
@@ -4310,18 +5963,6 @@
 "PropertyValue",
 "value":
 "ElectrodeGroup"
-},
-{
-"schemaKey":
-"PropertyValue",
-"value":
-"LFP"
-},
-{
-"schemaKey":
-"PropertyValue",
-"value":
-"Units"
 }
 ],
 "wasAttributedTo":
@@ -4369,6 +6010,529 @@
 }
 }
 ],
+"wasDerivedFrom":
+[
+{
+"anatomy":
+[
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_575",
+"name":
+"Central lateral nucleus of the thalamus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_155",
+"name":
+"Lateral dorsal nucleus of thalamus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_10703",
+"name":
+"Dentate gyrus, molecular layer",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_632",
+"name":
+"Dentate gyrus, granule cell layer",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_463",
+"name":
+"Field CA3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_466",
+"name":
+"alveus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_484682516",
+"name":
+"corpus callosum, body",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_940",
+"name":
+"cingulum bundle",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_882",
+"name":
+"Primary motor area, Layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_844",
+"name":
+"Primary motor area, Layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_648",
+"name":
+"Primary motor area, Layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_943",
+"name":
+"Primary motor area, Layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_320",
+"name":
+"Primary motor area, Layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_27",
+"name":
+"Intergeniculate leaflet of the lateral geniculate complex",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_496345668",
+"name":
+"Dorsal part of the lateral geniculate complex, core",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_496345664",
+"name":
+"Dorsal part of the lateral geniculate complex, shell",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1009",
+"name":
+"fiber tracts",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_382",
+"name":
+"Field CA1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_986",
+"name":
+"corpus callosum, splenium",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_484682520",
+"name":
+"optic radiation",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782570",
+"name":
+"Anterior area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782566",
+"name":
+"Anterior area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782562",
+"name":
+"Anterior area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782558",
+"name":
+"Anterior area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_312782554",
+"name":
+"Anterior area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1066",
+"name":
+"Anteromedial visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_281",
+"name":
+"Anteromedial visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_916",
+"name":
+"brachium of the superior colliculus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_10704",
+"name":
+"Dentate gyrus, polymorph layer",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_971",
+"name":
+"corpus callosum, posterior forceps",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_305",
+"name":
+"Primary visual area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_33",
+"name":
+"Primary visual area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_778",
+"name":
+"Primary visual area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_721",
+"name":
+"Primary visual area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_821",
+"name":
+"Primary visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_593",
+"name":
+"Primary visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_549",
+"name":
+"Thalamus",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1079",
+"name":
+"Medial geniculate complex, ventral part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_997",
+"name":
+"root",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_74",
+"name":
+"Lateral visual area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_613",
+"name":
+"Lateral visual area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_573",
+"name":
+"Lateral visual area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_973",
+"name":
+"Lateral visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_421",
+"name":
+"Lateral visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1088",
+"name":
+"Medial geniculate complex, medial part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1072",
+"name":
+"Medial geniculate complex, dorsal part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_649",
+"name":
+"Anterolateral visual area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_601",
+"name":
+"Anterolateral visual area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_233",
+"name":
+"Anterolateral visual area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1114",
+"name":
+"Anterolateral visual area, layer 4",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_905",
+"name":
+"Anterolateral visual area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1074",
+"name":
+"Anterolateral visual area, layer 1",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_258",
+"name":
+"Lateral septal nucleus, rostral (rostroventral) part",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_477",
+"name":
+"Striatum",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_698",
+"name":
+"Olfactory areas",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_814",
+"name":
+"Dorsal peduncular area",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1081",
+"name":
+"Infralimbic area, layer 6b",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1054",
+"name":
+"Infralimbic area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_84",
+"name":
+"Prelimbic area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_1021",
+"name":
+"Secondary motor area, layer 6a",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_767",
+"name":
+"Secondary motor area, layer 5",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_962",
+"name":
+"Secondary motor area, layer 2/3",
+"schemaKey":
+"Anatomy"
+},
+{
+"identifier":
+"http://purl.obolibrary.org/obo/MBA_656",
+"name":
+"Secondary motor area, layer 1",
+"schemaKey":
+"Anatomy"
+}
+],
+"identifier":
+"brain-region-sample",
+"sampleType":
+{
+"name":
+"tissuesample",
+"schemaKey":
+"SampleType"
+},
+"schemaKey":
+"BioSample"
+}
+],
 "wasGeneratedBy":
 [
 {
@@ -4389,15 +6553,15 @@
 "description":
 "Metadata generated by DANDI cli",
 "endDate":
-"2026-10-22T01:05:03.843401Z",
+"2026-12-24T03:33:10.784405Z",
 "id":
-"urn:uuid:ba59c505-af93-46b4-916f-b5c609516464",
+"urn:uuid:a53bf5a5-9b76-425d-9230-c13a1eb57da2",
 "name":
 "Metadata generation",
 "schemaKey":
 "Activity",
 "startDate":
-"2026-10-22T01:05:02.160898Z",
+"2026-12-24T03:33:09.553317Z",
 "wasAssociatedWith":
 [
 {
@@ -4410,14 +6574,14 @@
 "url":
 "https://github.com/dandi/dandi-cli",
 "version":
-"0.74.3"
+"0.85.0"
 }
 ]
 }
 ]
 },
 "modified":
-"2026-10-22T01:06:52.798731Z",
+"2026-12-24T03:34:22.633631Z",
 "path":
 "sub-865934/sub-865934_ses-ecephys-865934-2026-08-11-16-02-41_ecephys.nwb",
 "size":
